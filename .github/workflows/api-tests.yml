@@ -71,7 +71,7 @@ jobs:
             curl -s http://localhost:8080/health && break
             echo "Waiting for API..."
             sleep 2
-          Done
+          done
         env:
           PG_URL: "postgres://user:myAwEsOm3pa55@w0rd@localhost:5432/db"
           REDIS_URL: "redis://localhost:6379"

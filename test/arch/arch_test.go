@@ -31,7 +31,7 @@ const (
 	internalDir = "internal"
 	// Top-level non-BC areas under internal/.
 	appDir       = "app"
-	platformDir  = "platform"
+	platformDir  = "kernel"
 	contractsDir = "contract"
 	contextsDir  = "context"
 )
